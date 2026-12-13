@@ -6,7 +6,7 @@ Except where otherwise indicated, this project is licensed under the Creative Co
 
 Permissions
 
-You are welcome to copy, redistribute, modify, adapt, and build upon this work, including its game materials, documentation, world-building, artwork, and other original content.
+You are welcome to copy, redistribute, modify, adapt, and build upon this work.
 
 Conditions
 
